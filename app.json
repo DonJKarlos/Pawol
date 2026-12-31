@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "PAWOL",
+    "slug": "pawol",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": { "image": "./assets/icons/splash.png", "resizeMode": "contain", "backgroundColor": "#0C6E6E" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.kreoltech.pawol",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "PAWOL utilise le microphone pour la dictee vocale creole.",
+        "NSPhotoLibraryUsageDescription": "PAWOL accede a vos photos pour votre photo de profil et la carte etudiant.",
+        "NSCameraUsageDescription": "PAWOL utilise la camera pour la photo de profil et la verification.",
+        "NSLocationWhenInUseUsageDescription": "PAWOL detecte votre region pour choisir automatiquement la langue creole."
+      }
+    },
+    "android": {
+      "adaptiveIcon": { "foregroundImage": "./assets/icons/adaptive-icon.png", "backgroundColor": "#0C6E6E" },
+      "package": "com.kreoltech.pawol",
+      "versionCode": 1,
+      "permissions": ["RECORD_AUDIO","ACCESS_COARSE_LOCATION","ACCESS_FINE_LOCATION","CAMERA","INTERNET","ACCESS_NETWORK_STATE"]
+    },
+    "plugins": [
+      "expo-router","expo-secure-store","expo-sqlite",
+      ["expo-image-picker",{"photosPermission":"Photo de profil et justificatifs."}],
+      ["expo-location",{"locationWhenInUsePermission":"Detection de votre langue creole locale."}]
+    ],
+    "scheme": "pawol",
+    "extra": {
+      "supabaseUrl": "REMPLACER_SUPABASE_URL",
+      "supabaseAnonKey": "REMPLACER_SUPABASE_ANON_KEY",
+      "revenuecatIos": "REMPLACER_REVENUECAT_IOS",
+      "revenuecatAndroid": "REMPLACER_REVENUECAT_ANDROID",
+      "eas": { "projectId": "REMPLACER_EAS_PROJECT_ID" }
+    }
+  }
+}
